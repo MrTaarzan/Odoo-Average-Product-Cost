@@ -1,0 +1,2 @@
+id,name,model_id,group_id/id,operation,domain
+access_product_template,Access Product Template,product.template,base.group_user,crud,
